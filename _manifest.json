@@ -1,0 +1,34 @@
+{
+  "manifest_version": 2,
+  "id": "maibot.plugin.talking",
+  "name": "主动发言与回复",
+  "version": "1.1.0",
+  "description": "定时主动发言，LLM模型可配置，支持会话白名单和独立间隔",
+  "author": {
+    "name": "Orange_KevinZou",
+    "url": "https://github.com/orangekevinzou"
+  },
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/orangekevinzou/maibot-plugin-talking",
+    "homepage": "https://github.com/orangekevinzou/maibot-plugin-talking"
+  },
+  "host_application": {
+    "min_version": "1.0.0",
+    "max_version": "1.0.0"
+  },
+  "sdk": {
+    "min_version": "1.0.0",
+    "max_version": "2.99.99"
+  },
+  "capabilities": [
+    "send.text",
+    "config.get",
+    "chat.get_all_streams"
+  ],
+  "i18n": {
+    "default_locale": "zh-CN",
+    "supported_locales": ["zh-CN"]
+  },
+  "dependencies": []
+}
